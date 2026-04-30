@@ -1,0 +1,35 @@
+{
+  "target": "ssvf_award_clean",
+  "entity_column": "State",
+  "time_column": "Year",
+  "forecast_year": 2026,
+  "training_design": {
+    "train_years": "Years <= 2020",
+    "test_years": "Years >= 2021",
+    "reason": "Time-aware validation is used because the project goal is forecasting future awards."
+  },
+  "numeric_features": [
+    "Year",
+    "ssvf_award_clean_lag1",
+    "ssvf_award_clean_lag2",
+    "award_lag2_avg",
+    "Homeless_Veterans_lag1",
+    "Homeless_Veterans_lag2",
+    "Total_Expenditure_lag1",
+    "Total_Expenditure_lag2",
+    "Medical_Care_lag1",
+    "Medical_Care_lag2",
+    "Veteran_Population_lag1",
+    "Veteran_Population_lag2",
+    "Number_of_CoCs_lag1",
+    "Number_of_CoCs_lag2"
+  ],
+  "categorical_features": [
+    "State"
+  ],
+  "preprocessing": {
+    "missing_numeric_values": "Median imputation inside modeling pipeline",
+    "categorical_encoding": "One-hot encoding with handle_unknown='ignore'",
+    "target_cleaning": "Suspicious zero award values are flagged and cleaned before modeling"
+  }
+}

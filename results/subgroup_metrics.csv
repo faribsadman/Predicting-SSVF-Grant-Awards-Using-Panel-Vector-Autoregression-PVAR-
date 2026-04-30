@@ -1,0 +1,7 @@
+subgroup,model,rmse,mae,n_test_rows,interpretation_note
+Small-award entities,Naive last-year baseline,286908.72,105819.17,36,Subgroup metrics prevent large entities from hiding smaller-entity errors
+Small-award entities,Two-year average baseline,366200.97,156789.07,36,Subgroup metrics prevent large entities from hiding smaller-entity errors
+Mid-award entities,Naive last-year baseline,572530.28,260063.21,34,Subgroup metrics prevent large entities from hiding smaller-entity errors
+Mid-award entities,Two-year average baseline,370394.42,257337.47,34,Subgroup metrics prevent large entities from hiding smaller-entity errors
+Large-award entities,Naive last-year baseline,4983833.24,2064525.18,34,Subgroup metrics prevent large entities from hiding smaller-entity errors
+Large-award entities,Two-year average baseline,2165142.55,1315966.68,34,Subgroup metrics prevent large entities from hiding smaller-entity errors

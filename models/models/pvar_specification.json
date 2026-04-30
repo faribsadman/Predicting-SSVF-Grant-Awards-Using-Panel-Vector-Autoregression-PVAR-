@@ -1,0 +1,26 @@
+{
+  "model_name": "Fixed Effects Panel VAR",
+  "primary_role": "Main advanced model for dynamic interpretation",
+  "panel_identifiers": ["State", "Year"],
+  "lag_order": 1,
+  "estimation_approach": "Fixed Effects OLS Panel VAR",
+  "software": "R package panelvar",
+  "dependent_variables": [
+    "log_ssvf_award_total",
+    "log_Homeless.Veterans",
+    "log_Total.Expenditure"
+  ],
+  "transformation": "Natural log of positive values",
+  "filtering_rules": [
+    "ssvf_award_clean > 0",
+    "Homeless.Veterans > 0",
+    "Total.Expenditure > 0",
+    "Entities must have variation in the modeled variables"
+  ],
+  "interpretation_outputs": [
+    "coefficient table",
+    "orthogonal impulse response functions",
+    "forecast error variance decomposition"
+  ],
+  "causal_statement": "Associational dynamic model only; not causal proof."
+}

@@ -1,0 +1,8 @@
+metric,value,note
+rows,520,Total state/territory-year records in uploaded SSVF dataset
+columns,20,Number of raw columns
+unique_entities,52,States/territories included in panel
+min_year,2013,Earliest observation year
+max_year,2022,Latest observation year
+suspicious_zero_award_rows,67,Rows where ssvf_award_total is 0 and should be audited
+zero_award_share,0.1288,Share of rows with zero raw award

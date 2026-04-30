@@ -1,0 +1,5 @@
+model,role,train_years,test_years,rmse,mae,r2,smape_percent,final_use
+Two-year lag average baseline,Persistence forecasting baseline,2015-2020,2021-2022,1274297.9944476278,568622.5730769231,0.9865518849364444,9.580346971459738,Best transparent forecasting benchmark
+Lagged XGBoost,Advanced nonlinear prediction benchmark,2015-2020,2021-2022,1996489.983357717,811390.5516826923,0.9669893794581249,18.569200653701596,Machine-learning comparison and feature interpretation
+Naive last-year baseline,Simple historical baseline,2015-2020,2021-2022,2873319.707238183,796591.2980769231,0.9316265773790038,8.084332701844609,Minimum benchmark for persistence
+Fixed Effects Panel VAR,Main advanced dynamic panel model,2015-2020,2021-2022,N/A,N/A,N/A,N/A,Primary interpretation model using coefficients IRF and FEVD

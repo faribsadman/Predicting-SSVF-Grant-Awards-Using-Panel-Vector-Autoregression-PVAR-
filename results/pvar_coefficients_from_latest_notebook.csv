@@ -1,0 +1,4 @@
+lagged_variable_t_minus_1,ssvf_funding_log_response,veteran_homelessness_log_response,va_spending_log_response,interpretation
+SSVF Funding log,0.09 **,-0.04,-0.03 ***,Moderate funding persistence after fixed effects and log transformation
+Homeless Veterans log,-0.03,0.28 ***,-0.07 ***,Homeless veteran counts show persistence over time
+Total Expenditure log,0.32 ***,-0.62 ***,0.95 ***,VA spending is highly persistent and positively associated with future SSVF funding

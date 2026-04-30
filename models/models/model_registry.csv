@@ -1,0 +1,5 @@
+model_name,model_type,role,inputs,outputs,final_use
+Historical last-year baseline,Rule-based baseline,Transparent benchmark,"latest available SSVF award lag","next-year award estimate","baseline comparison"
+Two-year average baseline,Rule-based baseline,Persistence benchmark,"last two SSVF award lags","next-year award estimate","baseline comparison"
+Lagged XGBoost,Machine learning regression,Advanced predictive benchmark,"lagged awards, homeless veteran counts, VA expenditures, CoCs, veteran population, state","award prediction","predictive comparison and feature importance"
+Fixed Effects Panel VAR,Panel time-series model,Main advanced model,"log SSVF award total, log homeless veterans, log total expenditure","coefficients, IRF, FEVD","dynamic interpretation and panel modeling contribution"

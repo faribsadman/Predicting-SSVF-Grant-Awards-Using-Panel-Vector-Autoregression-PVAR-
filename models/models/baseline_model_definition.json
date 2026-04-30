@@ -1,0 +1,11 @@
+{
+  "historical_last_year_baseline": {
+    "formula": "prediction_t = award_{t-1}",
+    "purpose": "Transparent benchmark for award persistence"
+  },
+  "two_year_average_baseline": {
+    "formula": "prediction_t = mean(award_{t-1}, award_{t-2})",
+    "purpose": "Smooth persistence benchmark using recent award history"
+  },
+  "why_baselines_matter": "A capstone forecasting project needs simple baselines so that advanced models are judged against a meaningful reference point."
+}
